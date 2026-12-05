@@ -17,7 +17,7 @@ const CONFIG_APP = {
     //    Jika diisi: pilihan klien tersimpan otomatis ke Google Sheet, batas waktu dicek
     //    oleh server, dan link ke klien menjadi pendek (?c=KODE).
     //    Jika dikosongkan (""): aplikasi berjalan seperti biasa tanpa server.
-    urlServer: "https://script.google.com/macros/s/AKfycbyJaLKSuwLfPMBggkpheu-BAiA4MkEn1tB_bf17r4TlNS423OiYz_J9zCkXGIg9ix8_/exec",
+    urlServer: "https://script.google.com/macros/s/AKfycbwihXsmm-Jdnfh4U75FNLv5zkVECj8jufdRx57_Lxe1Bbq6tclQyljeUcDyOMm3W369/exec",
 
     // 4. Nomor WA admin (penerima list foto). Format 628xxx.
     //    Jika mode server aktif, nomor ini bisa diubah dari generatorLink (Pengaturan Studio)
